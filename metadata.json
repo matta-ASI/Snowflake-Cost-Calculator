@@ -1,0 +1,5 @@
+{
+  "name": "Snowflake Ingestion Cost Estimator",
+  "description": "A web application to estimate the monthly cost of various Snowflake data ingestion pipelines. Users can define their architecture by selecting ingestion methods, providing parameters, and receive a detailed cost breakdown.",
+  "requestFramePermissions": []
+}
